@@ -196,7 +196,7 @@ The model achieves high classification accuracy on the test dataset.
 
 ## 👨‍💻 Author
 
-** Amos Gaikwad**
+** Amos Gaikwad, Shreyash Bhagat, Praj Tarapurkar, Aadarsh Rajput**
 
 B.Tech Computer Science Engineering
 
